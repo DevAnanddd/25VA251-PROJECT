@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/25VA251-PROJECT/static/css/main.340f4a6c.css",
+    "main.js": "/25VA251-PROJECT/static/js/main.5e54dc0d.js",
+    "index.html": "/25VA251-PROJECT/index.html",
+    "main.340f4a6c.css.map": "/25VA251-PROJECT/static/css/main.340f4a6c.css.map",
+    "main.5e54dc0d.js.map": "/25VA251-PROJECT/static/js/main.5e54dc0d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.340f4a6c.css",
+    "static/js/main.5e54dc0d.js"
+  ]
+}
